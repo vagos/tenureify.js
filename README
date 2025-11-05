@@ -1,0 +1,8 @@
+tenureify.js
+------------
+
+A JavaScript program that strips almost all styling and media from an HTML document.
+
+> Roll like its 1995!
+
+To use, include the script in your HTML file.
